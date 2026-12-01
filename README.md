@@ -1,5 +1,6 @@
 <p align="center"><img src="blueprint/web/static/ark-logo.svg" width="88" height="88" alt="灵感方舟的双帆船标志"></p>
 <h1 align="center">灵感方舟 · Agent 工坊</h1>
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md" lang="en">English</a></p>
 
 <p align="center">在自己的电脑上设计 Agent，从一句想法开始，写清需求、试玩方案，再交给开发者。</p>
 <p align="center"><a href="#快速开始">快速开始</a> · <a href="#工作台功能">工作台功能</a> · <a href="#使用示例">使用示例</a> · <a href="#保存与备份">保存与备份</a></p>
